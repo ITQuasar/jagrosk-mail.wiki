@@ -1,7 +1,7 @@
 # Content-Type: multipart
 
 **Source: https://msdn.microsoft.com/en-us/library/ms527355%28v=exchg.10%29.aspx at 13/03/2016**
- 
+
 Multi-part Content-Type headers identify multipart messages. They require that a subtype and other elements be included in the header.
 
 ### multipart/alternative[RFC1521]
