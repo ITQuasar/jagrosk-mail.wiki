@@ -4,7 +4,7 @@ This article defines the flow, expected structure and rules that will be used by
 
 ## Flow 
 
-![Activity diagram for parsing messges](http://plantuml.com:80/plantuml/png/VOwnRW8n44Jx-uejuPhhGKgT0XgW9CKAxt4hsNkMFKJmzx4F229156x6R_PD1YSqH8kDiAF3Q103uH9bMLBjPv0pkkXPRKuOn4fQw5Jf-lLRuKnR9BNZHo74Pxbt1mJ_h_gvMw_ULiF9GsFPrfKdoHZwBIyNJ0AgwFEXEwE1ZzAr4v4hekRLX1ZWmn3AWFpI6_GiRc-F88bdYFip8Wg3-Z6Hb6kJvEjsZMPjrywl83jNrG_df3IdVPCnnkO7)
+![Activity diagram for parsing messges](http://plantuml.com:80/plantuml/png/VOuzRm8n44HxViMMSCtrYKITWZIGaXGhlCUjPEzPze3WtsCVEH0VIZlxPjvcSCACw6Cjx6Wt6CH0E4VvBAbsSyW9RVIijY3qOYKjTAfqFTqgd6c3fBPV5a9ybgdR8_YNwjVFz-hVQZXuQ2o_jKayGznR-pXE5NiScHWDl9Us6ObS4JMl9iJWNH-AExzL1Zs9szezO0z9nj2ZFFqHXK7Ta4ZAukZv_LkaUTCsYol8pbKxO_AEMdFQpJA6U040)
 
 ## Expected structure
 
